@@ -1,24 +1,24 @@
 <!-- 1 · Banner introductorio, bordes -->
-<img src="./assets/obraims-banner.jpg" alt="Stephen Baraka banner" width="100%" /> 
+<img src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/obraims-banner.jpg" alt="Stephen Baraka banner" width="100%" /> 
 
 <!-- 2 · Profile badges -->
 <p>
-  <img src="https://img.shields.io/github/followers/Obraims?label=Followers&style=flat&color=0e75b6" alt="GitHub followers" />
-  <img src="https://img.shields.io/badge/Software%20Engineering-Student-0e75b6" alt="Software Engineering Student" />
-  <img src="https://img.shields.io/badge/FinTech-Focus-0e75b6" alt="FinTech Focus" />
-  <img src="https://img.shields.io/badge/Graphic%20Design-Creative-0e75b6" alt="Graphic Design" />
-  <img src="https://img.shields.io/badge/Nairobi-Kenya-0e75b6" alt="Nairobi Kenya" />
-  <img src="https://img.shields.io/badge/Full--Stack-Developer-0e75b6" alt="Full-Stack Developer" />
+  <img src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-followers.svg" alt="GitHub followers" />
+  <img src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-software-engineering.svg" alt="Software Engineering Student" />
+  <img src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-fintech.svg" alt="FinTech Focus" />
+  <img src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-graphic-design.svg" alt="Graphic Design" />
+  <img src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-nairobi.svg" alt="Nairobi Kenya" />
+  <img src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-fullstack.svg" alt="Full-Stack Developer" />
 </p>
 
 <!-- 3 · Greetings -->
 <h1 style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
-  <img src="./assets/Waving%20Hand.png" alt="Waving Hand" width="30" height="30">
+  <img src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/waving-hand.png" alt="Waving Hand" width="30" height="30">
   Hi, I'm Stephen Baraka!
 </h1>
 
 <img 
-  src="./assets/aboutmeban.jpg" 
+  src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/aboutmeban.jpg" 
   alt="About Me Banner"  
   width="100%" 
   style="border-radius: 22px;" 
@@ -100,7 +100,7 @@
 <hr style="border: 2px solid #e1e4e8; margin: 20px 0;">
 
 <img 
-  src="./assets/skills-banner.png" 
+  src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/skills-banner.jpg" 
   alt="Technical Skills Banner" 
   width="100%" 
   style="border-radius: 22px;" 
@@ -114,75 +114,75 @@
 <!-- 5.1 · Programming Languages -->
 <h3 style="margin-top: 10px; margin-bottom: 8px;">💻 Programming Languages</h3>
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
-![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?&logo=PHP&logoColor=white)
-![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white)
-![Delphi](https://img.shields.io/badge/Delphi-EE1F35?logo=delphi&logoColor=white)
-![AssemblyScript](https://img.shields.io/badge/AssemblyScript-007AAC?logo=assemblyscript&logoColor=fff)
+![Java](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-java.svg)
+![Python](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-python.svg)
+![C](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-c.svg)
+![C++](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-cpp.svg)
+![JavaScript](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-javascript.svg)
+![Markdown](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-markdown.svg)
+![JSON](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-json.svg)
+![PHP](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-php.svg)
+![R](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-r.svg)
+![Delphi](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-delphi.svg)
+![AssemblyScript](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-assemblyscript.svg)
 
 <!-- 5.2 · Databases -->
 <h3 style="margin-top: 22px; margin-bottom: 8px;">🗄️ Databases</h3>
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white)
-![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white)
+![MySQL](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-mysql.svg)
+![MariaDB](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-mariadb.svg)
+![Postgres](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-postgres.svg)
+![MongoDB](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-mongodb.svg)
 
 <!-- 5.3 · Web Development -->
 <h3 style="margin-top: 22px; margin-bottom: 8px;">🌐 Web Development</h3>
 
-![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)
+![HTML](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-html.svg)
+![CSS](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-css.svg)
+![JavaScript](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-javascript.svg)
+![Node.js](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-nodejs.svg)
+![PHP](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-php.svg)
 
 <!-- 5.4 · Cloud, DevOps & Systems -->
 <h3 style="margin-top: 22px; margin-bottom: 8px;">☁️ Cloud, DevOps & Systems</h3>
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?logo=amazon-aws&logoColor=white) 
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?logo=kalilinux&logoColor=fff)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
+![AWS](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-aws.svg) 
+![Docker](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-docker.svg)
+![Kali Linux](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-kali-linux.svg)
+![Ubuntu](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-ubuntu.svg)
+![Windows](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-windows.svg)
 
 <!-- 5.5 · Data Science & AI Tools -->
 <h3 style="margin-top: 22px; margin-bottom: 8px;">📊 Data Science & AI Tools</h3>
 
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=fff)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-71D291?logo=python&logoColor=fff)
-![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)
-![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4EAEAA?logo=python&logoColor=fff)
-![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-F37626?logo=jupyter&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)
-![Deepseek](https://img.shields.io/badge/Deepseek-4D6BFF?logo=deepseek&logoColor=fff)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-886FBF?logo=googlegemini&logoColor=fff)
-![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?logo=perplexity&logoColor=fff)
+![Google Colab](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-google-colab.svg)
+![Matplotlib](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-matplotlib.svg)
+![NumPy](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-numpy.svg)
+![Pandas](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-pandas.svg)
+![Scikit-learn](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-scikit-learn.svg)
+![Seaborn](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-seaborn.svg)
+![R](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-r.svg)
+![Jupyter Notebook](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-jupyter-notebook.svg)
+![ChatGPT](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-chatgpt.svg)
+![Claude](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-claude.svg)
+![Deepseek](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-deepseek.svg)
+![Google Gemini](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-google-gemini.svg)
+![Perplexity](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-perplexity.svg)
 
 <!-- 5.6 · Design Tools -->
 <h3 style="margin-top: 22px; margin-bottom: 8px;">🎨 Design Tools</h3>
 
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?logo=adobephotoshop&logoColor=white)
-![Gimp](https://img.shields.io/badge/Gimp-5C5543?logo=gimp&logoColor=white)
-![Photopea](https://img.shields.io/badge/Photopea-18A497?logo=photopea&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?logo=canva&logoColor=white)
+![Adobe Photoshop](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-photoshop.svg)
+![Gimp](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-gimp.svg)
+![Photopea](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-photopea.svg)
+![Canva](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-canva.svg)
 
 <!-- 5.7 · Hardware & Low-Level Tools -->
 <h3 style="margin-top: 22px; margin-bottom: 8px;">🔌 Hardware & Low-Level Tools</h3>
 
-![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
-![Logisim](https://img.shields.io/badge/Logisim-4B5563?logoColor=white)
-![AssemblyScript](https://img.shields.io/badge/AssemblyScript-007AAC?logo=assemblyscript&logoColor=fff)
+![Arduino](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-arduino.svg)
+![Logisim](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-logisim.svg)
+![AssemblyScript](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-assemblyscript.svg)
 
 <!-- 5.8 · GitHub Activity & Contribution Snake -->
 <hr style="border: 2px solid #e1e4e8; margin: 20px 0;">
@@ -192,7 +192,7 @@
 </h2>
 
 <img 
-  src="./assets/github-contribution-grid-snake-dark.svg" 
+  src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/github-contribution-grid-snake-dark.svg" 
   alt="GitHub Contribution Grid Snake" 
   width="100%" 
   loading="lazy"
@@ -203,7 +203,7 @@
 <hr style="border: 2px solid #e1e4e8; margin: 20px 0;">
 
 <img 
-  src="./assets/social-banner.png" 
+  src="https://raw.githubusercontent.com/Obraims/Obraims/main/assets/social-banner.jpg" 
   alt="Social Media Banner"  
   width="100%" 
   style="border-radius: 22px;" 
@@ -216,15 +216,15 @@
 
 <br>
 
-[![Linktree](https://img.shields.io/badge/Linktree-43E55E?logo=linktree&logoColor=black)](https://linktr.ee/stephenbaraka)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/Obraims)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stephen-baraka-055b7040b)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=white)](mailto:stephenbaraka9283@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/obraims_)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@_obraims_?is_from_webapp=1&sender_device=pc)
-[![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=white)](https://x.com/Obraimss)
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?logo=twitch&logoColor=white)](https://www.twitch.tv/obraims)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white)](https://t.me/Obraims)
-[![Threads](https://img.shields.io/badge/Threads-000000?logo=threads&logoColor=white)](https://www.threads.net/@obraims_)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/254743717285)
-[![Pinterest](https://img.shields.io/badge/Pinterest-E60023?logo=pinterest&logoColor=white)](https://www.pinterest.com/Obraims)
+[![Linktree](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-linktree.svg)](https://linktr.ee/stephenbaraka)
+[![GitHub](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-github.svg)](https://github.com/Obraims)
+[![LinkedIn](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-linkedin.svg)](https://www.linkedin.com/in/stephen-baraka-055b7040b)
+[![Gmail](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-gmail.svg)](mailto:stephenbaraka9283@gmail.com)
+[![Instagram](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-instagram.svg)](https://www.instagram.com/obraims_)
+[![TikTok](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-tiktok.svg)](https://www.tiktok.com/@_obraims_?is_from_webapp=1&sender_device=pc)
+[![X](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-x.svg)](https://x.com/Obraimss)
+[![Twitch](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-twitch.svg)](https://www.twitch.tv/obraims)
+[![Telegram](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-telegram.svg)](https://t.me/Obraims)
+[![Threads](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-threads.svg)](https://www.threads.net/@obraims_)
+[![WhatsApp](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-whatsapp.svg)](https://wa.me/254743717285)
+[![Pinterest](https://raw.githubusercontent.com/Obraims/Obraims/main/assets/badges/badge-pinterest.svg)](https://www.pinterest.com/Obraims)
